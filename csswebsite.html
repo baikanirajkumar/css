@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS WEBSITES</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playwrite+NZ+Basic:wght@100..400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playwrite+NZ+Basic:wght@100..400&display=swap" rel="stylesheet">
+
+    <!-- Internal CSS -->
+    <style>
+       
+        .anchor-1:link{
+            color:black;
+        }
+        .anchor-1:visited{
+            color:orange;
+        }
+        .anchor-1:active{
+            color:yellowgreen;
+        }
+        .anchor-1:hover{
+            color:red;
+        }
+        .letter::first-letter{
+                color:blue;
+        }
+        .line::first-line{
+            color:aquamarine;
+        }
+        .decoration::after{
+            content:"❤️";    
+        }
+        .decoration::before{
+            content:"🎈";
+        }
+        #button{
+            background-color: red;
+        }
+        #button:hover{
+            background-color:brown;
+        }
+        .decoration{
+            text-decoration:underline;
+            text-shadow:12px 6px 2px palegreen;/* horizontal line vertical line blur radius color*/
+            text-transform:lowercase;/* capitalize,lowercase.uppercase*/
+            
+        }
+        .decoration::after{
+            content:"🎈"
+        }
+        .size::before{
+            content:"😘"
+        }
+        .lineheight{
+            line-height:0.1rem;
+        }
+        .size{
+            font-size:48px;
+        }
+        .line_height::first-letter{
+            color:bisque;
+
+        }
+        body{
+            font-family: "Playwrite NZ Basic", cursive;
+            font-style:italic;
+        }
+        .bold{
+            font-weight: 550;
+            
+        }
+        /* it will apply to only selected section */
+        .top-section{
+            background-color: blueviolet;
+        }
+        .more-section{
+            background-color:blue;  
+        }
+        /* it will apply to whole body */
+        body{
+            background-color: orchid;
+            color:blue;
+            text-align:center;
+        }
+        *{
+            color:aqua;
+        }
+        .card-1{
+            height:50%;
+            width:30%;
+            background-color: brown;
+
+        }
+        .card-2{
+            height:50%;
+            width:30%;
+            background-color: blue;
+
+        }
+        .card-3{
+            height:50%;
+            width:30%;
+            background-color: orange;
+
+        }
+        /* h4 {
+            color: blueviolet;
+        } */
+        /* .tv-section{
+            color:aqua
+        } */
+        /* #button{
+            color:brown;
+        } */
+        /* h3{
+            color:blue;
+        } */
+    </style>
+    
+</head>
+<body>
+    <center>
+        <section class="top-section">
+        <h1 style="color:red;">Unlimited movies, shows and more</h1>
+        <h4 class="size">Starts at ₹149. Cancel at any time.</h4>
+        <p class="line_height">Ready to watch? Enter your email to create or restart your membership.</p>
+        <input type="text" placeholder="Email address">
+        </section>
+        <section class="more-section">
+        <input id="button" type="submit" value="Get Started">
+        <h3 class="tv-section" id="button">Enjoy the Tv</h3>
+        <p class="tv-section">Watch on smart TVs, PlayStation, Xbox, Chromecast, Apple TV, Blu-ray players and more</p>
+        </section>
+    </center>
+    <section>
+        <h2 class="decoration">More reasons to join</h2>
+    <div class="card card-1">
+        <h3>Enjoy on your Tv</h3>
+        <p class="line">Watch on <span> smart TVs, PlayStation,</span> Xbox, Chromecast, Apple TV, Blu-ray players and more.</p>
+    </div>
+    <div class="card card-2">
+        <h2>Download your shows to watch offline</h2>
+        <p>Save your favourites easily and always have something to watch.</p>
+    </div>
+    <div class="card card-3">
+        <h3 class="line">Watch everywhere</h3>
+        <p class="bold">Stream unlimited movies and TV shows on your phone, tablet, laptop, and TV.</p>
+    </div>
+    <a href="https://www.netflix.com/in/" class="anchor-1">netflix link</a> <br>
+    <a href="https://www.netflix.com/in/" class="anchor-2">netflix link 2</a><br>
+    </section>
+</body>
+</html>

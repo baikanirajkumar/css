@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css positions</title>
+    <style>
+        body{
+            background-color:cornflowerblue;
+            height: 200vh;
+        }
+
+        .positions{
+            background-color:brown;
+            min-height:120vh;
+            width:30%;
+            margin:10px;
+            padding:4px;
+            color:aqua;
+            font-size:15px;
+        }
+
+        .relative{
+            background-color: chartreuse;
+            margin-left:1010px;
+            padding:10px;
+            position:relative;
+            right:80px;
+        }
+
+        .absolute{
+            background-color: purple;
+            margin-bottom:100px;
+            padding:10px;
+            position:absolute;
+            right:10px;
+        }
+
+        .fixed{
+            background-color:black;
+            margin-top:20px;
+            padding:10px;
+            position:fixed;
+            right:10px;
+        }
+
+        .sticky{
+            position: sticky;
+            top: 0;
+            background-color:brown;
+            color:orange;
+            padding:10px;
+            margin-top:20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="positions">
+        <div class="relative">Relative</div>
+        <div class="absolute">Absolute</div>
+        <div class="fixed">Fixed</div>
+        <div class="sticky">Sticky (scroll me)</div>
+
+        <!-- extra content to enable scrolling -->
+        <p>Lorem ipsum dolor sit amet...</p>
+        <p>Lorem ipsum dolor sit amet...</p>
+        <p>Lorem ipsum dolor sit amet...</p>
+        <p>Lorem ipsum dolor sit amet...</p>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagramm clone page</title>
+    <style>
+       *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family:Arial, Helvetica, sans-serif
+       }
+       body{
+        background-color: #fafafa;
+        display:flex;
+        justify-content: center;
+        align-items: center;
+        height:100vh;
+       }
+       .main{
+        width:350px;
+       }
+       .box{
+        border:1px solid #dbdbdb;
+        text-align:center;
+        background-color:#fff;
+        padding:15px
+
+       }
+       .Instagram-heading{
+        font-family:cursive;
+        margin-bottom: 15px;
+        }
+        input{
+            background-color: #fafafa;
+            width:100%;
+            padding:12px;
+            margin:15px 0;
+        }
+        .login{
+            background-color: blue;
+            width:100%;
+            padding: 8px;
+            border:none;
+            border-radius: 4px;
+            color:#fff;
+        }
+        .or{
+            display:flex;
+            justify-content: center;
+            margin:15px 0;
+        }
+        span{
+            flex:1;/*Take equal space inside the flex container*/
+            height:1px;
+            background-color: #dbdbdb;
+            margin:12px;
+        }
+        .or p{
+            color:#8e8e8e;
+            margin:0 12px; /*margin: top-bottom left-right; */
+        }
+        .fb{
+            display:block;
+            color:#385185;
+            font-size:15px;
+            font-weight:bold;
+            text-decoration:none;
+            margin-bottom:10px;
+        }
+        .forgot{
+            color:#00376b;
+            text-decoration:none;
+            font-size:12px;
+        }
+        .signup{
+            border:1px solid #dbdbdb;
+            text-align:center;
+            background-color:#fff;
+            padding:20px;
+            margin:15px 0;
+            font-size:15px;
+        }
+        .up{
+            color:#0095f6;
+            font-weight:bold;
+            cursor:pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="box">
+            <h1 class="Instagram-heading">Instagram</h1>
+            <input type="text" name="username" placeholder="phone number,username or email"/><br>
+            <input type="password" name="password" placeholder="Password"/>
+            <button class="login">Login</button>
+            <div class="or">
+                <span></span>
+                <p>OR</p>
+                <span></span>
+            </div>
+            <a href="#" class="fb">Log in With Facebook</a>
+            <a href="#" class="forgot">Forgot Password</a>
+
+        </div>
+        <div class="signup">
+            <p class="sign">Don't have an account?
+                <a class="up">Sign up</a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>
